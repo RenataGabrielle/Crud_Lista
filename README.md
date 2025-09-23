@@ -1,8 +1,3 @@
-Aqui está um **modelo de README.md** simples e bem organizado para você colocar no repositório do GitHub do seu trabalho.
-Basta criar um arquivo chamado **`README.md`** na raiz do projeto e colar o conteúdo abaixo:
-
----
-
 ```markdown
 # API RESTful de Cadastro de Alunos
 
