@@ -1,25 +1,24 @@
-## 📄 `README.md`
+Aqui está um **modelo de README.md** simples e bem organizado para você colocar no repositório do GitHub do seu trabalho.
+Basta criar um arquivo chamado **`README.md`** na raiz do projeto e colar o conteúdo abaixo:
+
+---
 
 ```markdown
-# 📚 CRUD de Alunos - Spring Boot (Lista em Memória)
+# API RESTful de Cadastro de Alunos
 
-Este é um projeto de exemplo desenvolvido com **Spring Boot**, utilizando arquitetura **MVC** e operações **CRUD** sobre uma lista de alunos mantida **em memória** (sem banco de dados).
+Este projeto é uma API RESTful desenvolvida em **Spring Boot** utilizando **arquitetura MVC**, com operações de **CRUD** (Create, Read, Update, Delete) sobre uma lista em memória — **sem uso de banco de dados**.
 
 ---
 
 ## 🚀 Tecnologias Utilizadas
-
-- Java 17
-- Spring Boot 3.x
-- Spring Web
-- Maven
-- VS Code / IntelliJ (IDE)
-- Git & GitHub
+- **Java 21** (ou compatível)
+- **Spring Boot** (Spring Web)
+- **Spring Boot DevTools** (opcional, para hot reload)
+- **Maven** (gerenciamento de dependências)
 
 ---
 
-## 🧱 Estrutura do Projeto
-
+## 📁 Estrutura do Projeto
 ```
 
 src/
@@ -27,99 +26,95 @@ src/
 └── java/
 └── com/
 └── exemplo/
-└── demo/
-├── controller/
-│   └── AlunoController.java
 ├── model/
 │   └── Aluno.java
 ├── service/
 │   └── AlunoService.java
-└── DemoApplication.java
-
-```
-
----
-
-## 📌 Funcionalidades
-
-- ✅ Cadastrar novo aluno
-- ✅ Listar todos os alunos
-- ✅ Buscar aluno por ID
-- ✅ Atualizar dados de um aluno
-- ✅ Remover aluno
-
----
-
-## 🔁 Endpoints da API
-
-| Método | Endpoint         | Descrição                 |
-|--------|------------------|---------------------------|
-| GET    | `/alunos`        | Lista todos os alunos     |
-| GET    | `/alunos/{id}`   | Busca aluno por ID        |
-| POST   | `/alunos`        | Cadastra novo aluno       |
-| PUT    | `/alunos/{id}`   | Atualiza dados do aluno   |
-| DELETE | `/alunos/{id}`   | Remove aluno por ID       |
-
----
-
-## 📦 Exemplo de Requisição (JSON)
-
-### ➕ Criar Aluno (POST)
-
-```
-
-POST /alunos
-Content-Type: application/json
-
-{
-"nome": "João da Silva",
-"curso": "Engenharia"
-}
-
-```
-
-### ✏️ Atualizar Aluno (PUT)
-
-```
-
-PUT /alunos/1
-Content-Type: application/json
-
-{
-"nome": "João Silva",
-"curso": "Matemática"
-}
+└── controller/
+└── AlunoController.java
 
 ````
 
 ---
 
-## ▶️ Como Executar
+## ⚙️ Funcionalidades
+- **Criar aluno** – `POST /alunos`
+- **Listar todos os alunos** – `GET /alunos`
+- **Buscar aluno por ID** – `GET /alunos/{id}`
+- **Atualizar aluno por ID** – `PUT /alunos/{id}`
+- **Remover aluno por ID** – `DELETE /alunos/{id}`
 
-1. Clone o projeto:
+---
 
-```bash
-git clone https://github.com/seu-usuario/seu-repositorio.git
-cd RenataGabrielle/Crud_Lista
+## ▶️ Como Executar o Projeto
+1. **Clonar este repositório**
+   ```bash
+   git clone https://github.com/<seu-usuario>/<seu-repositorio>.git
 ````
 
-2. Execute o projeto:
+2. **Abrir no IntelliJ IDEA ou VS Code** com suporte a Spring Boot.
+3. Executar a classe principal (com `@SpringBootApplication`).
+4. O servidor iniciará em:
 
-```bash
-./mvnw spring-boot:run
+   ```
+   http://localhost:8080
+   ```
+
+---
+
+## 🧪 Testando a API
+
+### Usando Postman ou outra ferramenta de requisições HTTP
+
+#### Criar aluno (POST)
+
+* **URL**: `http://localhost:8080/alunos`
+* **Body (JSON)**:
+
+```json
+{
+  "nome": "Renata",
+  "curso": "Sistemas de Informação"
+}
 ```
 
-> O servidor estará disponível em: `http://localhost:8080`
+#### Listar alunos (GET)
+
+```
+http://localhost:8080/alunos
+```
+
+#### Atualizar aluno (PUT)
+
+```
+http://localhost:8080/alunos/{id}
+```
+
+Body (JSON):
+
+```json
+{
+  "nome": "Novo Nome",
+  "curso": "Novo Curso"
+}
+```
+
+#### Deletar aluno (DELETE)
+
+```
+http://localhost:8080/alunos/{id}
+```
 
 ---
 
 ## 📌 Observações
 
-* Os dados são armazenados em memória, ou seja, **são perdidos ao reiniciar** a aplicação.
-* Projeto simples, ideal para fins didáticos e práticas iniciais com Spring Boot.
+* Os dados são **mantidos em memória**, portanto **serão perdidos** quando a aplicação for reiniciada.
+* Caso deseje persistência, será necessário integrar um banco de dados (ex.: H2, MySQL).
 
+---
 
+## 📄 Licença
 
-Se quiser, posso gerar esse `README.md` automaticamente e anexar para você baixar. Deseja isso?
-```
-# Crud_Lista
+Este projeto é de uso livre para fins de estudo e aprendizado.
+
